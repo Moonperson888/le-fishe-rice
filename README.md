@@ -10,4 +10,8 @@ A Windows 11 Rice that I made in my own le fishe theme.
 
 
 
-MY NEOVIM THEME WILL ONLY WORK WITH LAZYVIM 
+
+
+
+ 
+*my Neovim theme will only work with lazyvim, if your using another Neovim distro it wont work.*
